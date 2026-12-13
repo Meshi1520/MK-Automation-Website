@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Applications | MK Automation</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap"><style>
+:root{--bg:#f5f6f8;--surface:#ffffff;--ink:#0c1a3a;--muted:#55617a;--blue:#0b3ea8;--onblue:#ffffff;--steel:#8a919c;--steel2:#c9cdd4;--line:#dadee6;--chip:#f7f7f7;
+--fd:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--fb:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1122;--surface:#111a30;--ink:#e9eef9;--muted:#9ba7c0;--blue:#5b8dff;--onblue:#07112b;--steel:#8a919c;--steel2:#3a4560;--line:#222d48;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1122;--surface:#111a30;--ink:#e9eef9;--muted:#9ba7c0;--blue:#5b8dff;--onblue:#07112b;--steel:#8a919c;--steel2:#3a4560;--line:#222d48;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:17px;line-height:1.6;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.w{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:var(--fd);font-weight:700;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.005em}
+h1{font-size:clamp(2.6rem,6.5vw,4.6rem);text-transform:uppercase}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);text-transform:uppercase}
+h3{font-size:1.45rem;text-transform:uppercase}
+p{margin:0}
+a{color:inherit}
+.eyebrow{font-family:var(--fd);font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.95rem;color:var(--blue);display:flex;align-items:center;gap:.7rem}
+.eyebrow::before{content:"";width:34px;height:4px;background:var(--steel);clip-path:polygon(0 0,100%0,calc(100% - 4px) 100%,0 100%)}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:58px;width:auto;background:var(--chip);border-radius:3px;display:block}
+.brand span{font-family:var(--fd);font-weight:800;color:var(--blue);font-size:1.5rem;letter-spacing:.06em}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+nav.main a{font-family:var(--fd);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:1.05rem;text-decoration:none;padding:8px 12px;color:var(--muted)}
+nav.main a:hover,nav.main a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--blue)}
+nav.main a.quote{background:var(--blue);color:var(--onblue);margin-left:6px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);padding:8px 22px;box-shadow:none}
+.btn{display:inline-block;font-family:var(--fd);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:1.1rem;text-decoration:none;padding:13px 30px;background:var(--blue);color:var(--onblue);clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;position:relative;clip-path:none;border:2px solid var(--steel2)}
+.btn.ghost:hover{border-color:var(--blue)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:48px 64px}
+.hero p.lead{font-size:1.2rem;color:var(--muted);margin:20px 0 28px;max-width:34em}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap}
+.hero .pic{position:relative;min-width:0}
+.hero .pic::before{content:"";position:absolute;inset:18px -14px -14px 18px;background:var(--steel2);clip-path:polygon(0 0,100% 0,100% 100%,40px 100%)}
+.hero .pic img{position:relative;display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),calc(100% - 40px) 100%,0 100%)}
+.band{background:var(--blue);color:var(--onblue);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.facts div{padding:26px 24px;border-left:2px solid rgba(255,255,255,.28)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-family:var(--fd);font-size:2.1rem;text-transform:uppercase;line-height:1}
+.facts span{opacity:.9}
+section.s{padding-block:68px}
+.head{display:flex;flex-direction:column;gap:12px;margin-bottom:34px;max-width:40em}
+.head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.card .b{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.card .b p{color:var(--muted)}
+.card a.more{font-family:var(--fd);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--blue);text-decoration:none;margin-top:6px}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.app{background:var(--surface);border:1px solid var(--line);padding:26px 22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.app svg{width:44px;height:44px;stroke:var(--blue);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.app p{color:var(--muted);font-size:.98rem}
+.cta{background:var(--surface);border:1px solid var(--line);padding:38px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.gear{display:block;width:34px;height:34px}
+.gear circle{fill:none;stroke:var(--steel);}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-block:34px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:.95rem;align-items:center}
+.pagehead{padding-block:46px 30px;display:flex;flex-direction:column;gap:14px;max-width:44em}
+.pagehead p{color:var(--muted);font-size:1.15rem}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-block:34px}
+.prod.rev .pic{order:2}
+.prod .pic{background:var(--surface);border:1px solid var(--line);min-width:0}
+.prod .pic img{display:block;width:100%;aspect-ratio:4/4;object-fit:cover}
+.prod .txt{display:flex;flex-direction:column;gap:16px;min-width:0}
+.prod .txt p{color:var(--muted)}
+table.spec{width:100%;border-collapse:collapse;margin-top:6px}
+table.spec th,table.spec td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);font-weight:500}
+table.spec th{font-family:var(--fd);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);width:42%;font-size:1rem}
+.drawing{background:#fff;border:1px solid var(--line);padding:18px}
+.drawing img{display:block;width:100%;height:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.step{padding:22px 22px 22px 0;border-top:4px solid var(--steel2);position:relative;counter-increment:s}
+.step:hover{border-top-color:var(--blue)}
+.step::before{content:counter(s);font-family:var(--fd);font-weight:800;font-size:1.1rem;color:var(--blue)}
+.step h3{margin:6px 0 6px}
+.step p{color:var(--muted);font-size:.98rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.lockup{background:var(--chip);padding:22px;display:flex;flex-direction:column;align-items:center;gap:0}
+.lockup img{width:100%;max-width:420px;display:block}
+.lockup b{font-family:var(--fd);font-weight:800;color:#0b3ea8;font-size:clamp(2.2rem,8vw,3.6rem);letter-spacing:.08em;line-height:1}
+form.f{display:grid;gap:16px}
+form.f label{display:grid;gap:6px;font-family:var(--fd);text-transform:uppercase;letter-spacing:.1em;font-size:1rem;color:var(--muted)}
+form.f input,form.f select,form.f textarea{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-bottom:3px solid var(--steel2);padding:12px 14px;width:100%;min-width:0;border-radius:0}
+form.f input:focus,form.f select:focus,form.f textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+form.f .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{padding:14px 16px;background:var(--surface);border-left:5px solid var(--blue)}
+.info{display:grid;gap:18px}
+.info div{background:var(--surface);border:1px solid var(--line);padding:20px 22px}
+.info b{display:block;font-family:var(--fd);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (max-width:860px){.hero,.prod,.two{grid-template-columns:1fr}.prod.rev .pic{order:0}.apps{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:1fr}.facts div{border-left:0;border-top:2px solid rgba(255,255,255,.28);padding-left:0}.facts div:first-child{border-top:0}}
+@media (max-width:560px){.cards,.apps,.steps,form.f .row{grid-template-columns:1fr}nav.main a{padding:8px 8px}.cta{padding:26px}}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style></head><body><div class="w"><header class="top"><a class="brand" href="index.html" aria-label="MK Automation home"><img src="assets/mark.jpg" alt=""><span>AUTOMATION</span></a><nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Products</a><a href="applications.html" aria-current="page">Applications</a><a href="about.html">About</a><a class="quote" href="contact.html">Get a quote</a></nav></header></div><div class="w"><div class="pagehead"><div class="eyebrow">Applications</div><h1>Where our frames are used</h1><p>The same sturdy profile works across many building types.</p></div>
+<div class="apps" style="padding-bottom:50px"><div class="app"><svg viewBox="0 0 48 48"><path d="M8 42V10h20v32M28 20h12v22M4 42h40M14 16h8M14 24h8M14 32h8"/></svg><h3>Residential apartments</h3><p>Entry, room and utility doors for apartment blocks and housing projects.</p></div><div class="app"><svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36"/><path d="M15 14h4M23 14h4M31 14h2M15 22h4M23 22h4M31 22h2M20 42V32h8v10"/></svg><h3>Commercial offices</h3><p>Frames for offices, meeting rooms, stores and service areas.</p></div><div class="app"><svg viewBox="0 0 48 48"><rect x="6" y="6" width="36" height="36" rx="2"/><path d="M24 14v20M14 24h20"/></svg><h3>Healthcare</h3><p>Strong, easy to clean frames for clinics and hospital wards.</p></div><div class="app"><svg viewBox="0 0 48 48"><path d="M5 38V12M5 30h38v8M43 30v-6a6 6 0 0 0-6-6H20v12M11 24a4 4 0 1 0 0-.01"/></svg><h3>Hotels</h3><p>Matching frames for guest rooms and corridors, in large repeat quantities.</p></div></div></div><div class="w"><div class="cta"><div class="head" style="margin:0"><h2>Need frames for your project?</h2><p>Tell us the sizes and quantity. We will get back with a quote.</p></div><a class="btn" href="contact.html">Request a quote</a></div></div><div class="w"><footer><div class="brand" style="gap:10px"><img src="assets/mark.jpg" alt="" style="height:38px;background:var(--chip);border-radius:3px"><span style="font-family:var(--fd);font-weight:800;color:var(--blue);font-size:1.25rem;letter-spacing:.06em">AUTOMATION</span></div><svg class="gear" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="13" stroke-width="7" stroke-dasharray="5.1 5.1"/><circle cx="20" cy="20" r="11" stroke-width="3"/><circle cx="20" cy="20" r="4.5" stroke-width="3"/></svg><div>&copy; 2026 MK Automation. Demo website.</div></footer></div></body></html>
